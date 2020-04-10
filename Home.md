@@ -1,3 +1,4 @@
 Welcome to the Atuj wiki!
-### скришнот для игры можно найти [здесь](https://github.com/Paul-fall/Atuj/tree/master/game/screenshots) 
+### скриншоты игры можно найти [здесь](https://github.com/Paul-fall/Atuj/tree/master/game/screenshots) 
+### игру можно скачать [здесь](https://github.com/Paul-fall/Atuj/tree/master/game/game) 
 Paul-fall / Atuj
